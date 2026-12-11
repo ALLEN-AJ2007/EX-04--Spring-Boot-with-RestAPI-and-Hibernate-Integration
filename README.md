@@ -99,3 +99,17 @@ public class MovieController {
         }).orElse(ResponseEntity.notFound().build());
     }
 }
+
+<img width="1414" height="751" alt="596627867-a4811106-56f1-4f5e-80b6-f9a309a95aa7" src="https://github.com/user-attachments/assets/86130851-c810-4b2d-b903-0ae1a51bcb1d" />
+
+<img width="1397" height="825" alt="596628046-17cfeed4-9e5c-4492-a613-5e8b9f44a37e" src="https://github.com/user-attachments/assets/41798a37-40a8-482b-b36f-82bdf45e5209" />
+
+<img width="1421" height="754" alt="596628233-b378b8d2-63ba-486e-8a5e-0644634cf9f7" src="https://github.com/user-attachments/assets/b4737e4b-6c5b-45e0-9e22-140591c40ff4" />
+
+<img width="1425" height="730" alt="596628347-1b56a013-cde3-4a4e-ae7d-5ecbea292858" src="https://github.com/user-attachments/assets/8afd8086-907d-478c-8086-28fe062b7923" />
+
+##RESULT
+
+
+Thus, the Spring Boot application using Hibernate and REST APIs was successfully developed and executed for performing CRUD operations on the Movies database. The application successfully stores, retrieves, updates, and deletes movie records using Spring Data JPA and H2/MySQL database
+
